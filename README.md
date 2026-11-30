@@ -2,11 +2,13 @@
 
 **AIM**
 To develop an Android application to perform different animation operations on an ImageView, such as Move, Blink, Fade, Clockwise Rotation, Zoom, and Slide using Android Studio.
+
 **EQUIPMENTS REQUIRED**
 - Computer or Laptop
 - Android Studio (Latest Version)
 - Android Emulator or Android Mobile
 - Java Programming Language
+
 **ALGORITHM**
 1. Open Android Studio and create a new project.
 2. Select Empty Views Activity and choose Java as the programming language.
@@ -19,7 +21,9 @@ To develop an Android application to perform different animation operations on a
 9. Implement ScaleAnimation to perform Zoom operation.
 10. Set animation duration and start the animation when the corresponding button is clicked.
 11. Run the application and verify all animation operations.
+
 **PROGRAM**
+
 1. activity_main.xml
 ```
 <?xml version="1.0" encoding="utf-8"?>
