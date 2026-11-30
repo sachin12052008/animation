@@ -1,12 +1,12 @@
-Ex.No: 11 – Develop an Application to Add Animations to ImageView
-AIM
+**Ex.No: 11 Develop a application to add animations to ImageView,Move,blink,fade,clockwise,zoom,slide operations are perform in android studio.**
+**AIM**
 To develop an Android application to perform different animation operations on an ImageView, such as Move, Blink, Fade, Clockwise Rotation, Zoom, and Slide using Android Studio.
-EQUIPMENTS REQUIRED
+**EQUIPMENTS REQUIRED**
 - Computer or Laptop
 - Android Studio (Latest Version)
 - Android Emulator or Android Mobile
 - Java Programming Language
-ALGORITHM
+**ALGORITHM**
 1. Open Android Studio and create a new project.
 2. Select Empty Views Activity and choose Java as the programming language.
 3. Design the user interface with an ImageView and seven Buttons.
@@ -18,7 +18,7 @@ ALGORITHM
 9. Implement ScaleAnimation to perform Zoom operation.
 10. Set animation duration and start the animation when the corresponding button is clicked.
 11. Run the application and verify all animation operations.
-PROGRAM
+**PROGRAM**
 1. activity_main.xml
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -230,12 +230,11 @@ public class MainActivity extends AppCompatActivity {
 }
 ```
 
-
-OUTPUT
+**OUTPUT**
 The application displays an image with seven buttons. When each button is clicked, the corresponding animation is performed.
 <img width="1917" height="1078" alt="Screenshot 2026-11-30 140014" src="https://github.com/user-attachments/assets/92a91c0f-bfd0-4dca-b57e-406ed4b585b5" />
 <img width="1917" height="1078" alt="Screenshot 2026-11-30 135958" src="https://github.com/user-attachments/assets/5de5c74d-ed1d-4162-a5c7-fa02f7fc323f" />
 <img width="1917" height="1078" alt="Screenshot 2026-11-30 135950" src="https://github.com/user-attachments/assets/5aa0e3e9-012a-4a79-ab2a-385119637ab0" />
 
-RESULT
+**RESULT**
 Thus, the Android application to perform different animations on ImageView, such as Move, Blink, Fade, Clockwise Rotation, Zoom, and Slide, was successfully developed and executed using Java in Android Studio.
